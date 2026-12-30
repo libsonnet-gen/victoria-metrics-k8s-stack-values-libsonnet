@@ -1,0 +1,10 @@
+{
+  "description": "victoria-metrics-k8s-stack Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "victoria-metrics-k8s-stack",
+    "repo": "https://victoriametrics.github.io/helm-charts",
+    "versionLimit": 4
+  }
+}
